@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none" role="img" aria-label="Jahnavi Velala profile avatar placeholder">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="400" y2="400" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="50%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#090d16"/>
+    </linearGradient>
+    <radialGradient id="glowCyan" cx="0.25" cy="0.2" r="0.65">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowPurple" cx="0.8" cy="0.8" r="0.65">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ringGrad" x1="60" y1="60" x2="340" y2="340" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="50%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#a855f7"/>
+    </linearGradient>
+    <linearGradient id="silhouetteGrad" x1="120" y1="110" x2="280" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.9"/>
+      <stop offset="50%" stop-color="#6366f1" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0.9"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="400" height="400" rx="32" fill="url(#bgGrad)"/>
+  <rect width="400" height="400" rx="32" fill="url(#glowCyan)"/>
+  <rect width="400" height="400" rx="32" fill="url(#glowPurple)"/>
+
+  <!-- Subtle data grid -->
+  <g stroke="#94a3b8" stroke-opacity="0.08" stroke-width="1">
+    <path d="M0 80H400M0 160H400M0 240H400M0 320H400"/>
+    <path d="M80 0V400M160 0V400M240 0V400M320 0V400"/>
+  </g>
+
+  <!-- Orbit ring -->
+  <circle cx="200" cy="196" r="132" stroke="url(#ringGrad)" stroke-width="1.5" stroke-dasharray="6 6" opacity="0.55"/>
+  <circle cx="200" cy="196" r="108" stroke="#22d3ee" stroke-width="1" opacity="0.22"/>
+
+  <!-- Abstract professional portrait silhouette -->
+  <circle cx="200" cy="154" r="46" fill="url(#silhouetteGrad)" opacity="0.24"/>
+  <circle cx="200" cy="154" r="44" stroke="url(#ringGrad)" stroke-width="2" opacity="0.8"/>
+
+  <path d="M118 320C118 268 154 234 200 234C246 234 282 268 282 320" fill="url(#silhouetteGrad)" opacity="0.2"/>
+  <path d="M118 320C118 268 154 234 200 234C246 234 282 268 282 320" stroke="url(#ringGrad)" stroke-width="2" stroke-linecap="round" opacity="0.8"/>
+
+  <!-- Monogram -->
+  <text x="200" y="166" text-anchor="middle" fill="#f8fafc" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="34" font-weight="700" letter-spacing="2">JV</text>
+
+  <!-- Data node accents -->
+  <circle cx="92" cy="116" r="5" fill="#22d3ee"/>
+  <circle cx="312" cy="126" r="4" fill="#a855f7"/>
+  <circle cx="302" cy="284" r="5" fill="#3b82f6"/>
+  <circle cx="96" cy="272" r="4" fill="#22d3ee" opacity="0.7"/>
+</svg>
